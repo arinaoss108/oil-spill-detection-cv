@@ -41,7 +41,7 @@ Oil spill detection in seas from satellite imagery using computer vision | GENIU
 
 ```text
 ├── README.md                                  # Опис дослідження, методології та результатів
-└── oil_spill_detection_satellite_cv.ipynb     # Основний код проєкту (Google Colab): підготовка даних, навчання моделей, графіки та висновки
+└──      # Основний код проєкту (Google Colab)
 
 
 ## 🛰️ Джерело даних (Dataset)
